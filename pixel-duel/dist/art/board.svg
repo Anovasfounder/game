@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 440" preserveAspectRatio="none">
+  <defs>
+    <linearGradient id="wood" x2=".6" y2="1"><stop stop-color="#a86c50"/><stop offset=".27" stop-color="#754939"/><stop offset=".7" stop-color="#604033"/><stop offset="1" stop-color="#422d30"/></linearGradient>
+    <radialGradient id="cork" cx=".67" cy=".2" r=".95"><stop stop-color="#c79968"/><stop offset=".58" stop-color="#b28359"/><stop offset="1" stop-color="#805741"/></radialGradient>
+    <pattern id="flecks" width="39" height="33" patternUnits="userSpaceOnUse">
+      <path fill="#684735" opacity=".35" d="M2 3h3v1H2zM16 8h1v3h-2V9h1zM30 3h3v2h-3zM10 24h2v1h-2zM35 16h3v1h-3zM24 25h4v2h-3v-1h-1zM4 13h1v2H4zM34 31h2v1h-2zM18 18h2v1h-2z"/>
+      <path fill="#f2c394" opacity=".48" d="M8 6h2v1H8zM20 3h3v1h-2v1h-1zM2 23h3v1H2zM32 21h2v1h-2zM14 30h3v2h-2v-1h-1zM26 12h1v3h-1zM18 21h3v1h-3z"/>
+    </pattern>
+    <pattern id="grain" width="61" height="7" patternUnits="userSpaceOnUse"><path d="M1 1h27l9 1h17m-42 3h19l7-1h10" stroke="#cf9670" stroke-width=".8" fill="none" opacity=".3"/></pattern>
+  </defs>
+  <rect width="660" height="440" fill="url(#wood)"/><rect width="660" height="440" fill="url(#grain)"/>
+  <rect x="8" y="8" width="644" height="424" fill="url(#cork)"/><rect x="8" y="8" width="644" height="424" fill="url(#flecks)"/>
+  <path d="M0 0h660l-8 8H8v424l-8 8z" fill="#d39871" opacity=".48"/><path d="M6 6h648v428H6z" stroke="#4f3735" stroke-width="3" fill="none"/>
+  <!-- Two understated lengths of diagram string draped behind the cards. -->
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="m11 85 126 58 246 31 197 107 69-12M11 343l193-64 210-50 233-115" stroke="#583843" stroke-width="3.5" opacity=".43"/>
+    <path d="m11 83 126 58 246 31 197 107 69-12" stroke="#9e5150" stroke-width="2"/><path d="m11 341 193-64 210-50 233-115" stroke="#e0c19a" stroke-width="2"/>
+  </g>
+  <g fill="#63483d"><circle cx="12" cy="83" r="3"/><circle cx="648" cy="267" r="3"/><circle cx="647" cy="112" r="3"/><circle cx="11" cy="341" r="3"/></g>
+</svg>

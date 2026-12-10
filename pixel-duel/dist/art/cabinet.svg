@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 570" preserveAspectRatio="none" shape-rendering="crispEdges">
+  <defs>
+    <linearGradient id="shell" x2=".35" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#ff9166"/><stop offset=".24" stop-color="#ee5a53"/><stop offset=".57" stop-color="#a92d49"/><stop offset="1" stop-color="#722540"/></linearGradient>
+    <linearGradient id="banner" x2="0" y2="1"><stop stop-color="#e75551"/><stop offset=".3" stop-color="#d34a55"/><stop offset="1" stop-color="#a83250"/></linearGradient>
+    <linearGradient id="deck" x1=".15" x2=".95" y1="0" y2="1"><stop stop-color="#f08269"/><stop offset=".5" stop-color="#e55e59"/><stop offset="1" stop-color="#b23b50"/></linearGradient>
+    <linearGradient id="rail" x2="1" y2="0"><stop stop-color="#a75853"/><stop offset=".18" stop-color="#ffd092"/><stop offset=".52" stop-color="#ffc180"/><stop offset="1" stop-color="#de7751"/></linearGradient>
+    <radialGradient id="glass" cx=".45" cy=".36" r=".73"><stop stop-color="#253f50"/><stop offset=".62" stop-color="#1a3343"/><stop offset=".92" stop-color="#142735"/><stop offset="1" stop-color="#0d1d2a"/></radialGradient>
+    <pattern id="scan" width="4" height="4" patternUnits="userSpaceOnUse"><path d="M0 3h4v1H0z" fill="#071722" opacity=".18"/></pattern>
+    <pattern id="stripe" width="7" height="6" patternUnits="userSpaceOnUse"><path d="M0 6 6 0h1v2L3 6Z" fill="#ffbc82"/></pattern>
+    <pattern id="vent" width="7" height="5" patternUnits="userSpaceOnUse"><path d="M0 0h5v2H0z" fill="#5e283a"/><path d="M0 2h5v1H0z" fill="#e3766d"/></pattern>
+    <g id="screw"><path d="M1 0h4v1h1v4H5v1H1V5H0V1h1z" fill="#592940"/><path d="M1 0h4v1H1zM0 1h1v3H0z" fill="#f5b894"/><path d="M2 2h3v1H2z" fill="#ca8176"/></g>
+    <g id="button"><path d="M4 0h15v2h4v3h2v6h-3v3H4v-2H1V9H0V5h2V2h2z" fill="#4b2637"/><path d="M4 1h14v2h4v6h-3v3H5v-2H2V4h2z" fill="currentColor"/><path d="M5 1h12v1H5zm-2 2h5v2H3z" fill="#fff3bc" opacity=".89"/><path d="M3 8h3v1h13V8h3v2h-3v2H5v-2H3z" fill="#6e2943" opacity=".45"/></g>
+    <g id="side"><path d="M14 8h12v42h-4v13h-7v355h4v38h-5v18H6v-19h3V60h3V14h2z" fill="url(#rail)"/><path d="M15 10h3v44h-3v8h-2v313h-2V58h2V16h2z" fill="#ffe1a6"/><path d="M20 69h3v333h-3z" fill="#e25d58"/></g>
+  </defs>
+  <!-- stepped silhouette, steel chassis and twin brass trim -->
+  <path d="M16 0h468v4h5v6h4v46h5v413h2v80h-4v9h-8v8h-9v4H20v-4H10v-7H4v-8H0v-82h3V57h4V10h4V5h5z" fill="#261c2d"/>
+  <path d="M17 5h466v5h5v46h5v399h-7v15h9v76h-6v9H13v-6H6v-77h8v-15H7V58h5V14h5z" fill="url(#shell)"/>
+  <use href="#side"/><use href="#side" transform="translate(500 0) scale(-1 1)"/>
+  <path d="M26 5h448v48h-7v7H33v-6h-7z" fill="#672b43"/>
+  <path d="M30 7h440v39h-5v6H35v-5h-5z" fill="url(#banner)"/>
+  <path d="M31 7h438v3H31z" fill="#ffb087"/><path d="M37 48h426v2H37z" fill="#fb826f"/>
+  <path d="M40 14h30L55 40H39zM440 14h20v26h-35z" fill="url(#stripe)" opacity=".42"/>
+  <path d="M31 58h438v5h7v385h-5v21H29v-20h-6V67h8z" fill="#371f32"/>
+  <path d="M38 60h424v3h7v7h4v375h-4v15h-6v4H36v-5h-7V67h9z" fill="#5d3844"/>
+  <path d="M41 64h418v3h8v7h3v364h-3v12h-7v8H40v-5h-7V74h3v-8h5z" fill="#13232e"/>
+  <path d="M48 68h404v3h8v5h3v365h-3v7h-6v4H47v-3h-6v-6h-3V77h3v-6h7z" fill="url(#glass)"/>
+  <path d="M48 68h404v3h8v5h3v365h-3v7h-6v4H47v-3h-6v-6h-3V77h3v-6h7z" fill="url(#scan)"/>
+  <path d="M48 71h111l-4 3H48v3h-4v17h-3V77h3v-4h4z" fill="#8bc4c4" opacity=".26"/>
+  <path d="M455 434h4v7h-3v5h-7v2h-49v-1h44v-2h8v-4h3z" fill="#6590a0" opacity=".31"/>
+  <!-- angled control deck and shadowed front panel -->
+  <path d="M23 459h454v5h6v13h5v14h5v20h3v18H4v-18h4v-20h4v-14h6v-13h5z" fill="#632640"/>
+  <path d="M25 464h450v7h6v13h5v13h4v14H10v-15h4v-12h6v-14h5z" fill="url(#deck)"/>
+  <path d="M30 464h440v3H30z" fill="#ffac83"/><path d="M11 510h478v3H11z" fill="#ffad82"/>
+  <path d="M8 516h484v28h-4v6H12v-6H8z" fill="#ab3d4b"/><path d="M12 548h476v4H12z" fill="#692c40"/>
+  <path d="M18 524h70v14H18zM412 524h70v14h-70z" fill="url(#vent)"/>
+  <!-- joystick with layered shaft, rubber boot and a stepped specular highlight -->
+  <path d="M46 489h32v3h7v4h-4v3H42v-2h-6v-4h5v-2h5z" fill="#632d42"/><path d="M45 489h29v2h6v4h-6v2H45v-2h-5v-4h5z" fill="#302436"/>
+  <path d="M54 468h7v25h-7z" fill="#332738"/><path d="M56 468h3v24h-3z" fill="#b0827d"/><path d="M53 449h10v2h5v4h3v9h-3v5h-5v2H52v-2h-5v-4h-3v-10h3v-4h6z" fill="#5d2a40"/><path d="M53 449h9v2h5v3h2v8h-3v4h-6v2h-8v-3h-5v-4h-2v-6h3v-4h5z" fill="#e95f60"/><path d="M53 451h8v2h-6v2h-5v-2h3z" fill="#ffd09d"/><path d="M67 459h2v4h-4v3h-6v2h-6v-2h6v-2h5v-3h3z" fill="#ab344e"/>
+  <g transform="translate(105 479)"><use href="#button" color="#ffce6d"/><use href="#button" transform="translate(27 8)" color="#63c5be"/></g>
+  <g transform="translate(363 487)"><use href="#button" color="#69cdbe"/><use href="#button" transform="translate(28 -9)" color="#f4c16e"/><use href="#button" transform="translate(55 -1)" color="#ee7878"/></g>
+  <rect x="221" y="484" width="58" height="10" fill="#944152"/><rect x="225" y="484" width="50" height="8" fill="url(#vent)"/>
+  <path d="M231 522h38v23h-38z" fill="#723346"/><path d="M234 523h32v18h-32z" fill="#42303d"/><path d="M242 529h16v4h-16z" fill="#261f30"/><path d="M242 533h16v1h-16z" fill="#e49a72"/>
+  <g><use href="#screw" x="30" y="10"/><use href="#screw" x="464" y="10"/><use href="#screw" x="15" y="501"/><use href="#screw" x="477" y="501"/></g>
+  <path d="M121 530h7v3h-7z" fill="#a9f3cd"><animate attributeName="opacity" values="1;.65;1" dur="3s" repeatCount="indefinite"/></path><path d="M131 530h5v3h-5z" fill="#793c47"/>
+</svg>

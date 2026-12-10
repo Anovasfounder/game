@@ -1,0 +1,9 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#171324"><meta name="description" content="Challenge a friend to a timed school quiz in a hand-drawn pixel arcade."><title>Pixel Duel · Quiz Arcade</title><link rel="icon" href="art/mark.svg" type="image/svg+xml"><link rel="stylesheet" href="style.css"><script defer src="questions.js"></script><script defer src="rooms.js"></script><script defer src="game.js"></script></head>
+<body>
+<div class="shell">
+<header class="topbar"><button class="brand" data-action="home" aria-label="Pixel Duel home"><img src="art/mark.svg" alt=""><span>PIXEL<span>DUEL</span></span></button><div class="tools"><button class="hud-button" id="sound" data-action="sound" aria-pressed="false"><span data-icon="mute"></span><span class="tool-label">Sound off</span></button><button class="hud-button" data-action="help" aria-label="How to play"><span data-icon="help"></span><span class="tool-label">How to play</span></button></div></header>
+<main id="stage" tabindex="-1"><div class="world" aria-hidden="true"></div><div class="dust" aria-hidden="true"></div><section id="view"></section></main>
+<footer class="statusbar"><span class="ready"><i></i><span id="status">ARCADE READY</span></span><div id="shortcuts" class="shortcuts"></div><button class="record" data-action="record" aria-label="View player record"><span class="avatar" data-icon="avatar"></span><span id="playerTag">PLAYER 01</span></button></footer>
+</div><dialog id="modal"><div id="modalContent"></div></dialog><div id="toast" role="status"></div>
+</body></html>

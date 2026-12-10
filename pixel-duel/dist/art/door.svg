@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 740" preserveAspectRatio="none">
+  <defs>
+    <linearGradient id="paint" x2="1" y2=".2"><stop stop-color="#200f20"/><stop offset=".12" stop-color="#542239"/><stop offset=".49" stop-color="#833849"/><stop offset=".8" stop-color="#592438"/><stop offset=".98" stop-color="#351a2c"/><stop offset="1" stop-color="#160f1a"/></linearGradient>
+    <linearGradient id="inner" x2="1" y2="1"><stop stop-color="#341729"/><stop offset=".27" stop-color="#53273b"/><stop offset=".67" stop-color="#713749"/><stop offset="1" stop-color="#422032"/></linearGradient>
+    <linearGradient id="brass" x2="1" y2=".1"><stop stop-color="#503022"/><stop offset=".09" stop-color="#c28637"/><stop offset=".16" stop-color="#fff1ad"/><stop offset=".24" stop-color="#e2ad55"/><stop offset=".43" stop-color="#b07132"/><stop offset=".7" stop-color="#f5c468"/><stop offset=".87" stop-color="#ffe799"/><stop offset=".95" stop-color="#c48c42"/><stop offset="1" stop-color="#784924"/></linearGradient>
+    <linearGradient id="handle" x2=".12" y2="1"><stop stop-color="#a66d2f"/><stop offset=".15" stop-color="#ffe9a0"/><stop offset=".29" stop-color="#fbd07d"/><stop offset=".46" stop-color="#c68a3b"/><stop offset=".72" stop-color="#865027"/><stop offset=".87" stop-color="#cd9a49"/><stop offset="1" stop-color="#654022"/></linearGradient>
+    <pattern id="grain" width="7" height="7" patternUnits="userSpaceOnUse"><path d="M1 0v7m3-2V0" stroke="#e79593" stroke-width=".5" opacity=".14"/></pattern>
+    <g id="panel"><rect width="283" height="267" fill="#281524"/><path d="M0 0h283l-8 8H8v251l-8 8z" fill="#a15860"/><path d="M4 4h275l-6 6H10v245l-6 7z" fill="#623043"/><rect x="10" y="10" width="263" height="246" fill="#361a2d"/><path d="M13 13h257v240H13z" fill="url(#inner)"/><path d="m13 253 7-8h241V21l9-8v240z" fill="#a0565f"/><path d="M20 20h241v225H20z" fill="url(#inner)"/><path d="M22 22h237v221H22z" fill="url(#grain)"/></g>
+    <g id="rivet"><circle r="4.5" fill="#7c542c"/><circle cy="-.6" r="3.7" fill="url(#brass)"/><path d="m-2 1.6 4-3" stroke="#805a34" stroke-width="1.3"/></g>
+  </defs>
+  <rect width="400" height="740" fill="url(#paint)"/>
+  <rect width="400" height="740" fill="url(#grain)"/>
+  <path d="M0 0h14v740H0z" fill="#271421"/><path d="M7 0h3v740H7zM386 0h5v740h-5z" fill="#ae6366" opacity=".6"/><path d="M392 0h8v740h-8z" fill="#271421"/>
+  <use href="#panel" transform="translate(33 29) scale(.98 1.17)"/><use href="#panel" transform="translate(33 394) scale(.98 1.17)"/>
+  <path d="M14 353h300v3H14zm0 27h300v3H14z" fill="#a15b60" opacity=".65"/><path d="M14 356h300v4H14zm0 27h300v4H14z" fill="#3b1e30"/>
+  <!-- Close-fitting brass escutcheon with recessed keyhole and broad lever. -->
+  <rect x="327" y="270" width="54" height="226" rx="25" fill="#281724" opacity=".82"/>
+  <rect x="323" y="266" width="54" height="226" rx="25" fill="url(#brass)" stroke="#5a3c24" stroke-width="3"/>
+  <rect x="327" y="270" width="46" height="218" rx="22" fill="none" stroke="#ffe09b" opacity=".75"/>
+  <rect x="330" y="273" width="40" height="212" rx="20" fill="url(#brass)" stroke="#a06c32"/>
+  <use href="#rivet" x="350" y="285"/><use href="#rivet" x="350" y="470"/>
+  <path d="M350 411a5 5 0 0 1 3 9l2 12h-10l2-12a5 5 0 0 1 3-9z" fill="#432b20" stroke="#e1a94e" stroke-width="1.3"/>
+  <ellipse cx="350" cy="355" rx="17" ry="19" fill="#734b2a"/><ellipse cx="348" cy="352" rx="16" ry="17" fill="url(#brass)"/><ellipse cx="347" cy="352" rx="11" ry="12" fill="url(#handle)"/>
+  <path d="M350 352c0 9-8 14-19 14l-58-5c-9-1-18 3-26 2-9-1-13-9-11-15 4-9 14-10 24-9l66 7c8 1 18-2 24 6z" fill="#341e26" opacity=".66" transform="translate(3 6)"/>
+  <path d="M354 350c-1 9-10 13-21 13l-59-5c-9-1-18 2-27 2-8 0-13-6-13-11 0-8 8-13 19-13l76 9c9 1 19-3 25 5z" fill="url(#handle)" stroke="#875b2f" stroke-width="1.5"/>
+  <path d="M240 345c4-6 12-6 20-6l67 8c8 1 14 0 19 0" fill="none" stroke="#fff0b2" stroke-width="2" opacity=".85"/>
+</svg>
